@@ -19,7 +19,6 @@ Katılımcı isimlerini ekleyip aralarından rastgele bir kazanan seçmeni sağl
 ├── cark.html       # Çarkıfelek sayfası
 ├── styles.css       # Ortak stil (her iki sayfa da kullanır)
 ├── script.js       # Kura Çekme mantığı
-├── cark.css         # Çarkıfelek'e özel stil
 └── cark.js         # Çarkıfelek mantığı (canvas çizimi, dönme animasyonu)
 ```
 
@@ -38,5 +37,10 @@ Katılımcı isimlerini ekleyip aralarından rastgele bir kazanan seçmeni sağl
 ## Lisans
 
 Bu proje kişisel/eğitim amaçlı kullanım için serbestçe düzenlenebilir ve dağıtılabilir.
+
+👨‍💻 Geliştirici
+Melik Koçhan
+
+Bilgisayar Mühendisliği öğrencisi olarak Android ve masaüstü uygulamaları geliştirmekteyim. Kotlin, Jetpack Compose ve C# WinForms teknolojileriyle kullanıcı odaklı projeler geliştirmeye devam ediyorum.
 <img width="1900" height="865" alt="Ekran görüntüsü 2026-07-08 230100" src="https://github.com/user-attachments/assets/6b3f9db4-0cb4-4eee-b98e-9789dd905772" />
 <img width="1893" height="866" alt="Ekran görüntüsü 2026-07-08 230047" src="https://github.com/user-attachments/assets/cab7b8c0-203c-4ad3-9d08-739dd4d77f3a" />
