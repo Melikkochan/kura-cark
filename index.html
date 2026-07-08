@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kura Çekme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="index.html" class="nav-link">Kura Çekme</a>
+    <a href="cark.html" class="nav-link is-active">Çarkıfelek</a>
+  </nav>
+  <div class="eyebrow">Dijital Çekiliş Sitesi</div>
+  <h1>Kura Çekme</h1>
+  <p class="sub">Katılımcıları ekle, sonra kurayı çek. Her isim numaralı bir bilete dönüşür.</p>
+
+  <div class="layout">
+
+    <div class="panel">
+      <h2>Katılımcılar</h2>
+      <div class="hint">İsim yaz, Enter'a bas ya da Ekle'ye tıkla.</div>
+
+      <div class="input-row">
+        <input id="nameInput" type="text" placeholder="örn. Melik KOÇHAN" maxlength="60">
+        <button class="btn btn-add" id="addBtn">Ekle</button>
+      </div>
+
+      <div id="ticketList" class="tickets">
+        <div class="empty-state" id="emptyState">Henüz katılımcı yok. İlk bileti sen ekle.</div>
+      </div>
+
+      <div class="count-row">
+        <span id="countText">0 katılımcı</span>
+        <button class="btn btn-ghost" id="clearBtn">Tümünü Temizle</button>
+      </div>
+    </div>
+
+    <div class="panel drum-wrap">
+      <div class="drum" id="drum">
+        <div class="drum-count" id="drumCount">0</div>
+        <div class="drum-label">Katılımcı Sayısı</div>
+      </div>
+
+      <button class="draw-btn" id="drawBtn" disabled>Kurayı Çek</button>
+
+      <label class="option-row">
+        <input type="checkbox" id="removeWinner">
+        Kazananı kuradan çıkar
+      </label>
+
+      <div class="winner-card" id="winnerCard">
+        <div class="stamp-mark">KAZANAN<br>ÇEKİLDİ</div>
+        <div class="eyebrow-2">Kura Sonucu</div>
+        <div class="winner-name" id="winnerName">—</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>Tüm veriler yalnızca bu sayfada, tarayıcında tutulur.<br>Geliştirici Melik KOÇHAN</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

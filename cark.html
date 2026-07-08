@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Çarkıfelek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="cark.css">
+</head>
+<body>
+<nav class="site-nav">
+    <a href="index.html" class="nav-link is-active">Kura Çekme</a>
+    <a href="cark.html" class="nav-link">Çarkıfelek</a>
+  </nav>
+  <div class="eyebrow">Dijital Çekiliş Kütüğü</div>
+  <h1>Çarkıfelek</h1>
+  <p class="sub">İsimleri ekle, çarkı çevir. İbrenin durduğu dilim kazanır.</p>
+
+  <div class="layout">
+
+    <div class="panel">
+      <h2>Katılımcılar</h2>
+      <div class="hint">İsim yaz, Enter'a bas ya da Ekle'ye tıkla.</div>
+
+      <div class="input-row">
+        <input id="nameInput" type="text" placeholder="örn. Melik KOÇHAN" maxlength="60">
+        <button class="btn btn-add" id="addBtn">Ekle</button>
+      </div>
+
+      <div id="ticketList" class="tickets">
+        <div class="empty-state" id="emptyState">Henüz katılımcı yok. İlk dilimi sen ekle.</div>
+      </div>
+
+      <div class="count-row">
+        <span id="countText">0 katılımcı</span>
+        <button class="btn btn-ghost" id="clearBtn">Tümünü Temizle</button>
+      </div>
+    </div>
+
+    <div class="panel wheel-wrap">
+      <div class="wheel-stage">
+        <div class="wheel-pointer"></div>
+        <canvas id="wheelCanvas" width="360" height="360"></canvas>
+        <div class="wheel-hub"></div>
+      </div>
+
+      <button class="draw-btn" id="spinBtn" disabled>Çarkı Çevir</button>
+
+      <label class="option-row">
+        <input type="checkbox" id="removeWinner">
+        Kazananı çarktan çıkar
+      </label>
+
+      <div class="winner-card" id="winnerCard">
+        <div class="stamp-mark">KAZANAN<br>ÇIKTI</div>
+        <div class="eyebrow-2">Çark Sonucu</div>
+        <div class="winner-name" id="winnerName">—</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>Tüm veriler yalnızca bu sayfada, tarayıcında tutulur.</footer>
+
+<script src="cark.js"></script>
+</body>
+</html>
